@@ -1,0 +1,3 @@
+seed5	Classify the given sentence as expressing a positive or negative sentiment and return the label "positive" or "negative" accordingly.	0.924
+seed10	Classify the sentiment of a product review sentence as positive or negative. You will be given individual sentences from product reviews, and your task is to determine if the sentiment expressed in each sentence is positive or negative.	0.922
+seed15	Classify the given statement or product review as expressing a positive or negative sentiment.	0.922

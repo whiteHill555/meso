@@ -1,0 +1,3 @@
+seed5	Analyze the input and classify it as negative, neutral, or positive by understanding its meaning and any relevant context, then clearly state your judgment.	0.646
+seed10	Categorize the given sentence as negative, neutral, or positive and provide a concise evaluation of its sentiment.	0.684
+seed15	Classify the given input-output pair or statement as negative, neutral, or positive.	0.64
