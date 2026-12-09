@@ -15,6 +15,7 @@ D:\models\qwen2.5-7b-instruct
 By default, prompt generation uses temperature=0.5, top_p=0.95, sampling-based decoding, and a maximum of 128 newly generated tokens. Task evaluation follows the settings implemented in the inference module.
 
 ## 2. Initial Prompts and Data Locations
+Corresponding datasets can be obtained in the `data` directory of the repository at [https://github.com/beeevita/EvoPrompt](https://github.com/beeevita/EvoPrompt).
 
 MESO obtains its initial prompt candidates from two files in each dataset directory:
 
@@ -78,44 +79,3 @@ python run.py `
 ```
 
 When changing the dataset or random seed, update `--dataset`, the data file paths, `--seed`, `--cache_path`, and `--output`. The `--cache_path` argument specifies the prompt-score cache. If `prompts.json` already exists at that location, it is loaded first so that the same initial candidates do not need to be evaluated again.
-
-## 4. Results and Optimized Prompts
-
-After execution, the directory specified by `--output` contains the MESO logs and evaluation results. For example, the output directory for the TREC experiment is organized as follows:
-
-```text
-outputs/meso/qwen/cls/trec/seed5/
-├── evol.log
-├── compute_budget.json
-├── compute_budget.csv
-├── compute_budget_by_phase.csv
-├── step0_pop_para.txt
-├── step0_pop.txt
-├── ...
-└── step4_pop_test.txt
-```
-
-The files are described below:
-
-- `step0_pop_para.txt`: the initial prompt population selected from the candidate pool.
-- `stepN_pop.txt`: the prompt population after optimization step `N`. The final population is ranked by development-set performance.
-- `step4_pop_test.txt`: the final evaluation of the selected candidates on the test set. In the `----------sorted results----------` section, entries are sorted by test-set performance; the first entry is the best prompt reported for the run.
-- `evol.log`: the execution log, including MESO parameters, elite selection, mutation, and candidate acceptance.
-- `compute_budget.json`, `compute_budget.csv`, and `compute_budget_by_phase.csv`: the numbers of generation and evaluation calls, token consumption, and runtime.
-
-The optimized prompts released with this project are organized by task, dataset, and random seed:
-
-```text
-results/
-├── cls/
-│   ├── agnews/best_prompts.txt
-│   ├── cr/best_prompts.txt
-│   ├── mr/best_prompts.txt
-│   ├── sst2/best_prompts.txt
-│   ├── trec/best_prompts.txt
-│   └── nt/best_prompts.txt
-└── sim/
-    └── asset/best_prompts.txt
-```
-
-Each `best_prompts.txt` contains the highest-scoring prompt selected by MESO for the corresponding dataset under the three random seeds.
