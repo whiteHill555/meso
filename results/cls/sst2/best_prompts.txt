@@ -1,3 +1,0 @@
-seed5	Classify the given text as having a positive or negative sentiment and provide an analysis for your classification.	0.946
-seed10	Classify the sentiment of the given movie review as either "positive" or "negative" and provide a brief explanation for your classification.	0.956
-seed15	Classify the sentiment of the given movie review sentence as either "positive" or "negative" by analyzing the text provided.	0.954

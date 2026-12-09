@@ -1,3 +1,0 @@
-seed 5	Classify the topic of the following news as "World", "Sports", "Tech" or "Business".	0.798
-seed 10	Categorize the news article into one of the following categories: Tech, Sports, World, or Business by identifying its main theme.	0.816
-seed 15	Your job is to determine whether a news article belongs to the World, Sports, Business, or Tech category based on its primary theme.	0.846

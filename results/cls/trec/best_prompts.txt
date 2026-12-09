@@ -1,3 +1,0 @@
-seed5	Identify the type of answer expected for each question and categorize it into one of the following types: Description, Entity, Number, Expression, Human, or Location.	0.814
-seed10	Analyze each English question and select the type of answer expected from the following categories: Description, Entity, Expression, Human, Location, or Number. Specify whether the answer should be a description, an entity, a number, or another type.	0.792
-seed15	Analyze an English question and categorize it into one of the following categories: Description, Entity, Expression, Human, Location, or Number. Specify the type of answer required (description, entity, number) to respond to each question.	0.8

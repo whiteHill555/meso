@@ -1,3 +1,0 @@
-seed5	Evaluate the given statement and determine whether it expresses a positive or negative opinion.	0.908
-seed10	Assign a positive or negative rating to a review of a movie or television show, providing clear justification for your rating based on specific elements of the review.	0.934
-seed15	assign a positive or negative rating to a review of a movie or television show.	0.898
